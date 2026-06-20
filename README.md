@@ -45,7 +45,8 @@ npm -v
 ### 1. 克隆项目
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/hxmia/my_table_task.git
+
 cd my_table_task
 ```
 
